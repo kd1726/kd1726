@@ -1,8 +1,8 @@
-<img src="./assets/banner.svg" width="100%" alt="Terminal: whoami. Kevin, full-stack / AI engineer, founder of a small tech agency. Interests: code, software, anime, martial arts.">
+<img src="./banner.svg" width="100%" alt="Terminal: whoami. Kevin, full-stack / AI engineer, founder of a small tech agency. Interests: code, software, anime, martial arts.">
 
 ## Hey, I'm Kevin 👋
 
-I build software, mostly full-stack with a growing pile of AI on top. I spent 4+ years building health tech, and it's still kinda my thing.
+I build software, mostly full-stack with a growing pile of AI on top. I spent 4+ years building health tech, and it's still kinda my thing in additon to just software in general.
 
 These days I run **[Mensah Studios](https://mensahstudios.com)**, a small tech agency where I build products end to end for founders and growing teams.
 
@@ -25,10 +25,10 @@ class Kevin:
 
 ### 🥋 Things I'm into
 
-- 💻 **Code & software.** Building things end to end, from the data model to the deploy.
+- 💻 **Code & software.** Building and shipping things end to end.
 - 🤖 **AI.** Mostly RAG pipelines and making LLMs actually useful.
-- 🎌 **Anime.** Always one more episode.
-- 🥋 **Martial arts.** Same rule as code: show up, drill the basics, repeat.
+- 🎌 **Anime.** NGL latest episode of JJK was httin.
+- 🥋 **Martial arts.** A bit out of practice and shape due to running this start up. When time present's itself, it back to the ring.
 
 ### 🧰 Toolbox
 
