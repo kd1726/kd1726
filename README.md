@@ -1,4 +1,3 @@
-<img width="1280" height="360" alt="banner" src="https://github.com/user-attachments/assets/21c0e952-3916-402e-9cdd-a605cd7cabcb" /><img src="./assets/banner.svg" width="100%" alt="Terminal: whoami. Kevin, full-stack / AI engineer, founder of a small tech agency. Interests: code, software, anime, martial arts.">
 ![Uploading banner<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Terminal: whoami. Kevin, full-stack and AI engineer, founder of a small tech agency. Interests: code, software, anime, martial arts." xmlns:c2pa="http://c2pa.org/manifest">
 <defs>
 <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#22E1F5" stroke-opacity="0.05"/></pattern>
